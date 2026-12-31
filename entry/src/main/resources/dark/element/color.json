@@ -1,0 +1,9 @@
+{
+  "color": [
+    { "name": "pond_accent", "value": "#79E2BF" },
+    { "name": "pond_axis", "value": "#C2D5CF" },
+    { "name": "pond_danger", "value": "#FF959D" },
+    { "name": "pond_tint", "value": "#173C34" },
+    { "name": "start_window_background", "value": "#000000" }
+  ]
+}
